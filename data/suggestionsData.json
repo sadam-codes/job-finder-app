@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "name": "Ahmed Ali",
+    "skill": "React Native Developer",
+    "image": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "id": 2,
+    "name": "Fatima Khan",
+    "skill": "UI/UX Designer",
+    "image": "https://i.pravatar.cc/150?img=5"
+  },
+  {
+    "id": 3,
+    "name": "Hassan Malik",
+    "skill": "Full Stack Developer",
+    "image": "https://i.pravatar.cc/150?img=12"
+  },
+  {
+    "id": 4,
+    "name": "Ayesha Ahmed",
+    "skill": "Data Scientist",
+    "image": "https://i.pravatar.cc/150?img=9"
+  },
+  {
+    "id": 5,
+    "name": "Bilal Sheikh",
+    "skill": "DevOps Engineer",
+    "image": "https://i.pravatar.cc/150?img=15"
+  },
+  {
+    "id": 6,
+    "name": "Sara Riaz",
+    "skill": "Product Manager",
+    "image": "https://i.pravatar.cc/150?img=20"
+  }
+]
+

@@ -1,0 +1,147 @@
+[
+  {
+    "id": 1,
+    "userName": "Ahmed Ali",
+    "userImage": "https://i.pravatar.cc/150?img=1",
+    "userRole": "React Native Developer",
+    "timeAgo": "2h",
+    "postText": "Just finished building an amazing mobile app using React Native! The performance improvements are incredible. 🚀",
+    "postImage": "https://picsum.photos/400/300?random=1",
+    "likes": 45,
+    "comments": 12,
+    "shares": 8
+  },
+  {
+    "id": 2,
+    "userName": "Fatima Khan",
+    "userImage": "https://i.pravatar.cc/150?img=5",
+    "userRole": "UI/UX Designer",
+    "timeAgo": "4h",
+    "postText": "Design isn't just what it looks like - design is how it works. Working on a new project that's going to be game-changing!",
+    "postImage": "https://picsum.photos/400/300?random=2",
+    "likes": 89,
+    "comments": 23,
+    "shares": 15
+  },
+  {
+    "id": 3,
+    "userName": "Hassan Malik",
+    "userImage": "https://i.pravatar.cc/150?img=12",
+    "userRole": "Full Stack Developer",
+    "timeAgo": "6h",
+    "postText": "Excited to announce that our team launched a new feature today. Thanks to everyone who made it possible! 💻",
+    "postImage": "https://picsum.photos/400/300?random=3",
+    "likes": 67,
+    "comments": 18,
+    "shares": 9
+  },
+  {
+    "id": 4,
+    "userName": "Ayesha Ahmed",
+    "userImage": "https://i.pravatar.cc/150?img=9",
+    "userRole": "Data Scientist",
+    "timeAgo": "8h",
+    "postText": "Machine learning models are getting better every day. Just hit a new accuracy milestone on our prediction system! 📊",
+    "postImage": "https://picsum.photos/400/300?random=4",
+    "likes": 112,
+    "comments": 34,
+    "shares": 22
+  },
+  {
+    "id": 5,
+    "userName": "Bilal Sheikh",
+    "userImage": "https://i.pravatar.cc/150?img=15",
+    "userRole": "DevOps Engineer",
+    "timeAgo": "10h",
+    "postText": "Automated deployment pipeline is now live! Reduced deployment time by 80%. Automation saves lives! ⚙️",
+    "postImage": "https://picsum.photos/400/300?random=5",
+    "likes": 56,
+    "comments": 14,
+    "shares": 11
+  },
+  {
+    "id": 6,
+    "userName": "Sara Riaz",
+    "userImage": "https://i.pravatar.cc/150?img=20",
+    "userRole": "Product Manager",
+    "timeAgo": "12h",
+    "postText": "Great products are built by great teams. Proud of what we've accomplished this quarter! Let's keep pushing forward. 🎯",
+    "postImage": "https://picsum.photos/400/300?random=6",
+    "likes": 94,
+    "comments": 28,
+    "shares": 17
+  },
+  {
+    "id": 7,
+    "userName": "Usman Qureshi",
+    "userImage": "https://i.pravatar.cc/150?img=33",
+    "userRole": "Backend Developer",
+    "timeAgo": "14h",
+    "postText": "Optimized our API response time from 500ms to 50ms. Sometimes the best solutions are the simplest ones! 🔧",
+    "postImage": "https://picsum.photos/400/300?random=7",
+    "likes": 78,
+    "comments": 19,
+    "shares": 13
+  },
+  {
+    "id": 8,
+    "userName": "Zainab Hassan",
+    "userImage": "https://i.pravatar.cc/150?img=47",
+    "userRole": "Marketing Specialist",
+    "timeAgo": "1d",
+    "postText": "Content is king! Our latest campaign reached over 1 million people. Marketing at its finest! 📈",
+    "postImage": "https://picsum.photos/400/300?random=8",
+    "likes": 145,
+    "comments": 42,
+    "shares": 29
+  },
+  {
+    "id": 9,
+    "userName": "Mohammad Asif",
+    "userImage": "https://i.pravatar.cc/150?img=51",
+    "userRole": "Cybersecurity Expert",
+    "timeAgo": "1d",
+    "postText": "Security isn't a one-time thing, it's a continuous process. Stay vigilant, stay secure! 🔒",
+    "postImage": "https://picsum.photos/400/300?random=9",
+    "likes": 63,
+    "comments": 16,
+    "shares": 7
+  },
+  {
+    "id": 10,
+    "userName": "Maryam Shah",
+    "userImage": "https://i.pravatar.cc/150?img=45",
+    "userRole": "Mobile App Developer",
+    "timeAgo": "1d",
+    "postText": "Just shipped a new update with awesome features! User feedback has been amazing. Thank you all! 📱",
+    "postImage": "https://picsum.photos/400/300?random=10",
+    "likes": 101,
+    "comments": 31,
+    "shares": 18
+  },
+  {
+    "id": 11,
+    "userName": "Ali Raza",
+    "userImage": "https://i.pravatar.cc/150?img=23",
+    "userRole": "Cloud Architect",
+    "timeAgo": "2d",
+    "postText": "Cloud infrastructure scaled beautifully during peak traffic. That's what good architecture does! ☁️",
+    "postImage": "https://picsum.photos/400/300?random=11",
+    "likes": 72,
+    "comments": 21,
+    "shares": 10
+  },
+  {
+    "id": 12,
+    "userName": "Hina Malik",
+    "userImage": "https://i.pravatar.cc/150?img=30",
+    "userRole": "Graphic Designer",
+    "timeAgo": "2d",
+    "postText": "Creativity is intelligence having fun! Working on some exciting new design concepts. Can't wait to share! 🎨",
+    "postImage": "https://picsum.photos/400/300?random=12",
+    "likes": 88,
+    "comments": 25,
+    "shares": 14
+  }
+]
+

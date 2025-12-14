@@ -1,0 +1,147 @@
+[
+  {
+    "id": 1,
+    "companyName": "Tech Solutions Inc.",
+    "companyLogo": "sadam.jpeg",
+    "jobTitle": "Senior React Native Developer",
+    "location": "Karachi, Pakistan",
+    "jobType": "Full-time",
+    "salary": "$80k - $120k",
+    "posted": "2 days ago",
+    "applicants": 45,
+    "skills": ["React Native", "JavaScript", "Redux", "REST API"]
+  },
+  {
+    "id": 2,
+    "companyName": "Digital Innovations",
+    "companyLogo": "https://picsum.photos/80/80?random=22",
+    "jobTitle": "UI/UX Designer",
+    "location": "Lahore, Pakistan",
+    "jobType": "Full-time",
+    "salary": "$60k - $90k",
+    "posted": "1 day ago",
+    "applicants": 32,
+    "skills": ["Figma", "Adobe XD", "Prototyping", "User Research"]
+  },
+  {
+    "id": 3,
+    "companyName": "Cloud Systems Ltd",
+    "companyLogo": "https://picsum.photos/80/80?random=23",
+    "jobTitle": "Full Stack Developer",
+    "location": "Islamabad, Pakistan",
+    "jobType": "Remote",
+    "salary": "$70k - $100k",
+    "posted": "3 days ago",
+    "applicants": 78,
+    "skills": ["Node.js", "React", "MongoDB", "AWS"]
+  },
+  {
+    "id": 4,
+    "companyName": "Data Analytics Pro",
+    "companyLogo": "https://picsum.photos/80/80?random=24",
+    "jobTitle": "Data Scientist",
+    "location": "Karachi, Pakistan",
+    "jobType": "Full-time",
+    "salary": "$90k - $130k",
+    "posted": "5 days ago",
+    "applicants": 56,
+    "skills": ["Python", "Machine Learning", "TensorFlow", "SQL"]
+  },
+  {
+    "id": 5,
+    "companyName": "DevOps Experts",
+    "companyLogo": "https://picsum.photos/80/80?random=25",
+    "jobTitle": "DevOps Engineer",
+    "location": "Lahore, Pakistan",
+    "jobType": "Full-time",
+    "salary": "$85k - $115k",
+    "posted": "1 week ago",
+    "applicants": 28,
+    "skills": ["Docker", "Kubernetes", "CI/CD", "Linux"]
+  },
+  {
+    "id": 6,
+    "companyName": "Mobile First",
+    "companyLogo": "https://picsum.photos/80/80?random=26",
+    "jobTitle": "iOS Developer",
+    "location": "Karachi, Pakistan",
+    "jobType": "Remote",
+    "salary": "$75k - $105k",
+    "posted": "4 days ago",
+    "applicants": 41,
+    "skills": ["Swift", "iOS SDK", "UIKit", "Core Data"]
+  },
+  {
+    "id": 7,
+    "companyName": "Web Creators",
+    "companyLogo": "https://picsum.photos/80/80?random=27",
+    "jobTitle": "Frontend Developer",
+    "location": "Lahore, Pakistan",
+    "jobType": "Full-time",
+    "salary": "$65k - $95k",
+    "posted": "6 days ago",
+    "applicants": 67,
+    "skills": ["React", "TypeScript", "CSS", "Webpack"]
+  },
+  {
+    "id": 8,
+    "companyName": "Security First",
+    "companyLogo": "https://picsum.photos/80/80?random=28",
+    "jobTitle": "Cybersecurity Analyst",
+    "location": "Islamabad, Pakistan",
+    "jobType": "Full-time",
+    "salary": "$95k - $135k",
+    "posted": "2 days ago",
+    "applicants": 19,
+    "skills": ["Network Security", "Penetration Testing", "SIEM", "Firewall"]
+  },
+  {
+    "id": 9,
+    "companyName": "AI Innovations",
+    "companyLogo": "https://picsum.photos/80/80?random=29",
+    "jobTitle": "Machine Learning Engineer",
+    "location": "Karachi, Pakistan",
+    "jobType": "Full-time",
+    "salary": "$100k - $140k",
+    "posted": "1 week ago",
+    "applicants": 52,
+    "skills": ["Python", "TensorFlow", "PyTorch", "NLP"]
+  },
+  {
+    "id": 10,
+    "companyName": "Blockchain Labs",
+    "companyLogo": "https://picsum.photos/80/80?random=30",
+    "jobTitle": "Blockchain Developer",
+    "location": "Remote",
+    "jobType": "Full-time",
+    "salary": "$110k - $150k",
+    "posted": "3 days ago",
+    "applicants": 35,
+    "skills": ["Solidity", "Ethereum", "Web3", "Smart Contracts"]
+  },
+  {
+    "id": 11,
+    "companyName": "Design Studio",
+    "companyLogo": "https://picsum.photos/80/80?random=31",
+    "jobTitle": "Graphic Designer",
+    "location": "Lahore, Pakistan",
+    "jobType": "Part-time",
+    "salary": "$40k - $60k",
+    "posted": "5 days ago",
+    "applicants": 89,
+    "skills": ["Photoshop", "Illustrator", "InDesign", "Branding"]
+  },
+  {
+    "id": 12,
+    "companyName": "Cloud Architect Co.",
+    "companyLogo": "https://picsum.photos/80/80?random=32",
+    "jobTitle": "Cloud Architect",
+    "location": "Islamabad, Pakistan",
+    "jobType": "Full-time",
+    "salary": "$120k - $160k",
+    "posted": "4 days ago",
+    "applicants": 24,
+    "skills": ["AWS", "Azure", "Cloud Infrastructure", "Architecture"]
+  }
+]
+

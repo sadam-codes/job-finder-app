@@ -1,0 +1,143 @@
+[
+  {
+    "id": 1,
+    "name": "Ahmed Ali",
+    "skill": "React Native Developer",
+    "description": "5+ years of experience in mobile app development",
+    "image": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "id": 2,
+    "name": "Fatima Khan",
+    "skill": "UI/UX Designer",
+    "description": "Creating beautiful and intuitive user experiences",
+    "image": "https://i.pravatar.cc/150?img=5"
+  },
+  {
+    "id": 3,
+    "name": "Hassan Malik",
+    "skill": "Full Stack Developer",
+    "description": "Building scalable web and mobile applications",
+    "image": "https://i.pravatar.cc/150?img=12"
+  },
+  {
+    "id": 4,
+    "name": "Ayesha Ahmed",
+    "skill": "Data Scientist",
+    "description": "Turning data into actionable insights",
+    "image": "https://i.pravatar.cc/150?img=9"
+  },
+  {
+    "id": 5,
+    "name": "Bilal Sheikh",
+    "skill": "DevOps Engineer",
+    "description": "Automating deployments and infrastructure",
+    "image": "https://i.pravatar.cc/150?img=15"
+  },
+  {
+    "id": 6,
+    "name": "Sara Riaz",
+    "skill": "Product Manager",
+    "description": "Leading product strategy and execution",
+    "image": "https://i.pravatar.cc/150?img=20"
+  },
+  {
+    "id": 7,
+    "name": "Usman Qureshi",
+    "skill": "Backend Developer",
+    "description": "Building robust API and server solutions",
+    "image": "https://i.pravatar.cc/150?img=33"
+  },
+  {
+    "id": 8,
+    "name": "Zainab Hassan",
+    "skill": "Marketing Specialist",
+    "description": "Driving growth through digital marketing",
+    "image": "https://i.pravatar.cc/150?img=47"
+  },
+  {
+    "id": 9,
+    "name": "Mohammad Asif",
+    "skill": "Cybersecurity Expert",
+    "description": "Protecting digital assets and systems",
+    "image": "https://i.pravatar.cc/150?img=51"
+  },
+  {
+    "id": 10,
+    "name": "Maryam Shah",
+    "skill": "Mobile App Developer",
+    "description": "Creating native and cross-platform apps",
+    "image": "https://i.pravatar.cc/150?img=45"
+  },
+  {
+    "id": 11,
+    "name": "Ali Raza",
+    "skill": "Cloud Architect",
+    "description": "Designing scalable cloud infrastructure",
+    "image": "https://i.pravatar.cc/150?img=23"
+  },
+  {
+    "id": 12,
+    "name": "Hina Malik",
+    "skill": "Graphic Designer",
+    "description": "Designing compelling visual content",
+    "image": "https://i.pravatar.cc/150?img=30"
+  },
+  {
+    "id": 13,
+    "name": "Tariq Mahmood",
+    "skill": "AI/ML Engineer",
+    "description": "Building intelligent machine learning models",
+    "image": "https://i.pravatar.cc/150?img=36"
+  },
+  {
+    "id": 14,
+    "name": "Nida Ali",
+    "skill": "Frontend Developer",
+    "description": "Crafting beautiful and responsive web interfaces",
+    "image": "https://i.pravatar.cc/150?img=42"
+  },
+  {
+    "id": 15,
+    "name": "Shoaib Akhtar",
+    "skill": "Database Administrator",
+    "description": "Managing and optimizing database systems",
+    "image": "https://i.pravatar.cc/150?img=58"
+  },
+  {
+    "id": 16,
+    "name": "Rida Khan",
+    "skill": "QA Engineer",
+    "description": "Ensuring software quality and reliability",
+    "image": "https://i.pravatar.cc/150?img=61"
+  },
+  {
+    "id": 17,
+    "name": "Faisal Iqbal",
+    "skill": "Blockchain Developer",
+    "description": "Building decentralized applications",
+    "image": "https://i.pravatar.cc/150?img=68"
+  },
+  {
+    "id": 18,
+    "name": "Rabia Aslam",
+    "skill": "Content Writer",
+    "description": "Creating engaging and SEO-friendly content",
+    "image": "https://i.pravatar.cc/150?img=70"
+  },
+  {
+    "id": 19,
+    "name": "Hamza Waseem",
+    "skill": "System Administrator",
+    "description": "Maintaining and securing IT infrastructure",
+    "image": "https://i.pravatar.cc/150?img=27"
+  },
+  {
+    "id": 20,
+    "name": "Iqra Naeem",
+    "skill": "Project Manager",
+    "description": "Leading cross-functional teams to success",
+    "image": "https://i.pravatar.cc/150?img=52"
+  }
+]
+

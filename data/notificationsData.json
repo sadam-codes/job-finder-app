@@ -1,0 +1,141 @@
+[
+  {
+    "id": 1,
+    "type": "like",
+    "userName": "Ahmed Ali",
+    "userImage": "https://i.pravatar.cc/150?img=1",
+    "message": "liked your post",
+    "timeAgo": "5m",
+    "postImage": "https://picsum.photos/100/100?random=1"
+  },
+  {
+    "id": 2,
+    "type": "comment",
+    "userName": "Fatima Khan",
+    "userImage": "https://i.pravatar.cc/150?img=5",
+    "message": "commented on your post",
+    "comment": "Great work! This looks amazing.",
+    "timeAgo": "12m",
+    "postImage": "https://picsum.photos/100/100?random=2"
+  },
+  {
+    "id": 3,
+    "type": "connection",
+    "userName": "Hassan Malik",
+    "userImage": "https://i.pravatar.cc/150?img=12",
+    "message": "sent you a connection request",
+    "timeAgo": "1h",
+    "postImage": null
+  },
+  {
+    "id": 4,
+    "type": "share",
+    "userName": "Ayesha Ahmed",
+    "userImage": "https://i.pravatar.cc/150?img=9",
+    "message": "shared your post",
+    "timeAgo": "2h",
+    "postImage": "https://picsum.photos/100/100?random=4"
+  },
+  {
+    "id": 5,
+    "type": "like",
+    "userName": "Bilal Sheikh",
+    "userImage": "https://i.pravatar.cc/150?img=15",
+    "message": "liked your post",
+    "timeAgo": "3h",
+    "postImage": "https://picsum.photos/100/100?random=5"
+  },
+  {
+    "id": 6,
+    "type": "connection",
+    "userName": "Sara Riaz",
+    "userImage": "https://i.pravatar.cc/150?img=20",
+    "message": "accepted your connection request",
+    "timeAgo": "4h",
+    "postImage": null
+  },
+  {
+    "id": 7,
+    "type": "comment",
+    "userName": "Usman Qureshi",
+    "userImage": "https://i.pravatar.cc/150?img=33",
+    "message": "commented on your post",
+    "comment": "I totally agree with your point!",
+    "timeAgo": "5h",
+    "postImage": "https://picsum.photos/100/100?random=7"
+  },
+  {
+    "id": 8,
+    "type": "like",
+    "userName": "Zainab Hassan",
+    "userImage": "https://i.pravatar.cc/150?img=47",
+    "message": "liked your post",
+    "timeAgo": "6h",
+    "postImage": "https://picsum.photos/100/100?random=8"
+  },
+  {
+    "id": 9,
+    "type": "mention",
+    "userName": "Mohammad Asif",
+    "userImage": "https://i.pravatar.cc/150?img=51",
+    "message": "mentioned you in a post",
+    "timeAgo": "7h",
+    "postImage": "https://picsum.photos/100/100?random=9"
+  },
+  {
+    "id": 10,
+    "type": "connection",
+    "userName": "Maryam Shah",
+    "userImage": "https://i.pravatar.cc/150?img=45",
+    "message": "sent you a connection request",
+    "timeAgo": "8h",
+    "postImage": null
+  },
+  {
+    "id": 11,
+    "type": "like",
+    "userName": "Ali Raza",
+    "userImage": "https://i.pravatar.cc/150?img=23",
+    "message": "liked your post",
+    "timeAgo": "10h",
+    "postImage": "https://picsum.photos/100/100?random=11"
+  },
+  {
+    "id": 12,
+    "type": "comment",
+    "userName": "Hina Malik",
+    "userImage": "https://i.pravatar.cc/150?img=30",
+    "message": "commented on your post",
+    "comment": "This is exactly what I needed to see!",
+    "timeAgo": "12h",
+    "postImage": "https://picsum.photos/100/100?random=12"
+  },
+  {
+    "id": 13,
+    "type": "share",
+    "userName": "Tariq Mahmood",
+    "userImage": "https://i.pravatar.cc/150?img=36",
+    "message": "shared your post",
+    "timeAgo": "1d",
+    "postImage": "https://picsum.photos/100/100?random=13"
+  },
+  {
+    "id": 14,
+    "type": "connection",
+    "userName": "Nida Ali",
+    "userImage": "https://i.pravatar.cc/150?img=42",
+    "message": "accepted your connection request",
+    "timeAgo": "1d",
+    "postImage": null
+  },
+  {
+    "id": 15,
+    "type": "like",
+    "userName": "Shoaib Akhtar",
+    "userImage": "https://i.pravatar.cc/150?img=58",
+    "message": "liked your post",
+    "timeAgo": "2d",
+    "postImage": "https://picsum.photos/100/100?random=15"
+  }
+]
+
